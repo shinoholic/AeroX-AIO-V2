@@ -176,7 +176,7 @@ function printSystemReady(botTag, hasWebhookError, hasMongoose, hasLavalink) {
   console.log(`\n${Colors.BLUE}◆${Colors.RESET} ${Colors.BOLD}${Colors.GREEN}Authentication successful${Colors.RESET} ${Colors.DIM}→${Colors.RESET} ${Colors.PURPLE}${botTag}${Colors.RESET}`);
   console.log(`   ${separator.repeat(20)}`);
   console.log(`\n   ${Colors.BOLD}${Colors.PURPLE}✦ System Operational ✦${Colors.RESET}`);
-  console.log(`   ${Colors.DIM}${Colors.WHITE}Modified by ${Colors.PINK}itsfizys${Colors.WHITE} and ${Colors.PINK}AeroX Development${Colors.RESET}`);
+  console.log(`   ${Colors.DIM}${Colors.WHITE}Modified by ${Colors.PINK}shinoholic${Colors.WHITE} and ${Colors.PINK}AeroX Development${Colors.RESET}`);
   console.log(`   ${Colors.DIM}${Colors.WHITE}Ready to serve with elegance and precision${Colors.RESET}\n`);
   console.log(`   ${separator.repeat(20)}\n`);
 }

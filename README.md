@@ -15,7 +15,7 @@ A feature-rich Discord bot built with Discord.js v14 providing comprehensive ser
 
 ### Development Team
 - **AeroX Development** - Original bot development and architecture
-- **itsfizys** - Code modifications and enhancements
+- **shinoholic** - Code modifications and enhancements
 
 ### Special Thanks
 - **Team Kronix** - For providing the rare Rabbit code and granting permission to use it
@@ -262,7 +262,7 @@ This project is provided as-is for educational and personal use.
 
 **Made with ❤️ by AeroX Development**
 
-*Modified by itsfizys*
+*Modified by shinoholic*
 
 *Special thanks to Team Kronix for the Rabbit code*
 
